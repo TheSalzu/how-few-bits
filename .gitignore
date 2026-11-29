@@ -1,0 +1,4 @@
+data/scratch/
+figures/scratch/
+__pycache__/
+*.pyc
